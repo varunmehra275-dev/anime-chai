@@ -1,107 +1,102 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
+<!-- Anime Chai profile picture. Same palette as the cards (brand/brand.css):
+     black ground, white Anton type, masala-yellow accent + ring (like the AC tag),
+     chilli-red box, and the cream "chai take" sticker with its chai-brown shadow. -->
 <style>
 @font-face { font-family: "Anton"; src: url("../fonts/anton-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-weight: 900; src: url("../fonts/inter-latin-900-normal.woff2") format("woff2"); }
 html, body { margin: 0; background: transparent; }
 svg { display: block; }
 </style></head>
 <body>
 <svg id="logo" width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
-      <circle cx="6" cy="6" r="4.5" fill="#ff9f1c" opacity=".55"/>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="5" cy="5" r="3.2" fill="#ffc83d" opacity=".10"/>
     </pattern>
+    <radialGradient id="glow" cx="50%" cy="52%" r="50%">
+      <stop offset="0" stop-color="#ffc83d" stop-opacity=".30"/>
+      <stop offset=".55" stop-color="#ffc83d" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#ffc83d" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="round"><circle cx="540" cy="540" r="540"/></clipPath>
-    <path id="arcTop" d="M 200 520 A 340 340 0 0 1 880 520"/>
+    <path id="arcTop" d="M 215 520 A 325 325 0 0 1 865 520"/>
   </defs>
 
+  <!-- black ground, manga speed rays, halftone, warm glow -->
   <g clip-path="url(#round)">
-    <!-- masala-yellow base + halftone -->
-    <rect width="1080" height="1080" fill="#ffc83d"/>
-    <rect width="1080" height="1080" fill="url(#dots)"/>
-    <!-- anime sunburst -->
+    <rect width="1080" height="1080" fill="#08080a"/>
     <g id="rays" transform="translate(540 560)"></g>
-    <circle cx="540" cy="560" r="300" fill="#ffc83d"/>
-    <circle cx="540" cy="560" r="300" fill="url(#dots)"/>
+    <rect width="1080" height="1080" fill="url(#dots)"/>
+    <rect width="1080" height="1080" fill="url(#glow)"/>
   </g>
 
-  <!-- top arched word -->
-  <text font-family="Anton" font-size="150" letter-spacing="10" text-anchor="middle" fill="#08080a" transform="translate(9 10)">
+  <!-- yellow ring, like the AC corner tag -->
+  <circle cx="540" cy="540" r="508" fill="none" stroke="#ffc83d" stroke-width="26"/>
+
+  <!-- ANIME, arched, white Anton with a yellow drop -->
+  <text font-family="Anton" font-size="138" letter-spacing="12" text-anchor="middle" fill="#ffc83d" transform="translate(7 8)">
     <textPath href="#arcTop" startOffset="50%">ANIME</textPath>
   </text>
-  <text font-family="Anton" font-size="150" letter-spacing="10" text-anchor="middle" fill="#fff" stroke="#08080a" stroke-width="12" paint-order="stroke" stroke-linejoin="round">
+  <text font-family="Anton" font-size="138" letter-spacing="12" text-anchor="middle" fill="#fff">
     <textPath href="#arcTop" startOffset="50%">ANIME</textPath>
   </text>
 
-  <!-- steam: three wobbly anime swirls -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#08080a" stroke-width="30">
-      <path d="M470 470 C 440 430, 500 405, 470 365 S 480 300, 455 275"/>
-      <path d="M545 460 C 515 415, 580 390, 548 345 S 560 285, 540 250"/>
-      <path d="M620 470 C 595 430, 650 405, 625 365"/>
-    </g>
-    <g stroke="#fff" stroke-width="15">
-      <path d="M470 470 C 440 430, 500 405, 470 365 S 480 300, 455 275"/>
-      <path d="M545 460 C 515 415, 580 390, 548 345 S 560 285, 540 250"/>
-      <path d="M620 470 C 595 430, 650 405, 625 365"/>
-    </g>
+  <!-- steam -->
+  <g fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M478 455 C 450 418, 506 396, 478 360 S 488 302, 466 280"/>
+    <path d="M545 448 C 518 408, 578 385, 550 345 S 560 292, 542 262"/>
+    <path d="M612 455 C 590 420, 640 398, 618 362"/>
   </g>
   <!-- sparkles -->
-  <g stroke="#08080a" stroke-width="7" stroke-linejoin="round">
-    <path d="M660 300 l14 34 34 14 -34 14 -14 34 -14 -34 -34 -14 34 -14z" fill="#fff"/>
-    <path d="M395 330 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9z" fill="#ff3b2f"/>
-    <path d="M720 430 l7 16 16 7 -16 7 -7 16 -7 -16 -16 -7 16 -7z" fill="#fff"/>
+  <g fill="#ffc83d">
+    <path d="M668 300 l13 32 32 13 -32 13 -13 32 -13 -32 -32 -13 32 -13z"/>
+    <path d="M398 336 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z" fill="#ff3b2f"/>
+    <path d="M722 432 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6z" fill="#fff"/>
   </g>
 
-  <!-- kulhad (clay chai cup) with a kawaii anime face -->
-  <g stroke="#08080a" stroke-width="14" stroke-linejoin="round">
-    <path d="M360 500 L720 500 L672 790 Q 540 830 408 790 Z" fill="#c8792a"/>
-    <!-- clay shading -->
-    <path d="M640 520 L700 520 L656 775 Q 630 784 610 788 Z" fill="#a5601f" stroke="none"/>
-    <!-- rim + chai -->
-    <ellipse cx="540" cy="500" rx="185" ry="42" fill="#e9a35a"/>
-    <ellipse cx="540" cy="503" rx="152" ry="27" fill="#7a3f12" stroke-width="8"/>
-    <ellipse cx="500" cy="497" rx="48" ry="8" fill="#b06a2c" stroke="none"/>
+  <!-- cream sticker behind the cup, chai-brown offset shadow (the chai-take sticker) -->
+  <g transform="rotate(-4 540 640)">
+    <rect x="322" y="470" width="436" height="330" rx="44" fill="#c8792a" transform="translate(14 16)"/>
+    <rect x="322" y="470" width="436" height="330" rx="44" fill="#fff4d6"/>
   </g>
-  <!-- face -->
+
+  <!-- kulhad with a kawaii anime face -->
+  <g stroke="#08080a" stroke-width="13" stroke-linejoin="round">
+    <path d="M378 505 L702 505 L660 770 Q 540 806 420 770 Z" fill="#c8792a"/>
+    <path d="M628 523 L684 523 L646 757 Q 622 765 604 769 Z" fill="#a5601f" stroke="none"/>
+    <ellipse cx="540" cy="505" rx="166" ry="38" fill="#e9a35a"/>
+    <ellipse cx="540" cy="508" rx="136" ry="24" fill="#7a3f12" stroke-width="7"/>
+    <ellipse cx="503" cy="502" rx="42" ry="7" fill="#b06a2c" stroke="none"/>
+  </g>
   <g>
-    <!-- eyes: big shiny anime eyes -->
-    <g stroke="#08080a" stroke-width="8">
-      <ellipse cx="478" cy="625" rx="38" ry="50" fill="#08080a"/>
-      <ellipse cx="602" cy="625" rx="38" ry="50" fill="#08080a"/>
-    </g>
-    <ellipse cx="478" cy="645" rx="26" ry="20" fill="#ff3b2f" opacity=".85"/>
-    <ellipse cx="602" cy="645" rx="26" ry="20" fill="#ff3b2f" opacity=".85"/>
-    <circle cx="465" cy="606" r="15" fill="#fff"/>
-    <circle cx="589" cy="606" r="15" fill="#fff"/>
-    <circle cx="491" cy="650" r="7" fill="#fff"/>
-    <circle cx="615" cy="650" r="7" fill="#fff"/>
-    <!-- blush -->
-    <ellipse cx="425" cy="690" rx="30" ry="14" fill="#ff7aa8" opacity=".8"/>
-    <ellipse cx="655" cy="690" rx="30" ry="14" fill="#ff7aa8" opacity=".8"/>
-    <!-- happy mouth -->
-    <path d="M512 690 Q 540 735 568 690 Z" fill="#ff3b2f" stroke="#08080a" stroke-width="9" stroke-linejoin="round"/>
+    <ellipse cx="484" cy="618" rx="34" ry="45" fill="#08080a"/>
+    <ellipse cx="596" cy="618" rx="34" ry="45" fill="#08080a"/>
+    <ellipse cx="484" cy="637" rx="23" ry="18" fill="#ffc83d"/>
+    <ellipse cx="596" cy="637" rx="23" ry="18" fill="#ffc83d"/>
+    <circle cx="472" cy="601" r="13" fill="#fff"/>
+    <circle cx="584" cy="601" r="13" fill="#fff"/>
+    <circle cx="495" cy="642" r="6" fill="#fff"/>
+    <circle cx="607" cy="642" r="6" fill="#fff"/>
+    <ellipse cx="436" cy="678" rx="27" ry="12" fill="#ff7aa8" opacity=".85"/>
+    <ellipse cx="644" cy="678" rx="27" ry="12" fill="#ff7aa8" opacity=".85"/>
+    <path d="M515 678 Q 540 718 565 678 Z" fill="#ff3b2f" stroke="#08080a" stroke-width="8" stroke-linejoin="round"/>
   </g>
 
-  <!-- CHAI banner -->
-  <g transform="rotate(-6 540 865)">
-    <rect x="262" y="782" width="556" height="172" rx="22" fill="#08080a" transform="translate(12 14)"/>
-    <rect x="262" y="782" width="556" height="172" rx="22" fill="#ff3b2f" stroke="#08080a" stroke-width="12"/>
-    <text x="540" y="928" font-family="Anton" font-size="124" letter-spacing="16" text-anchor="middle" fill="#fff" stroke="#08080a" stroke-width="10" paint-order="stroke" stroke-linejoin="round">CHAI</text>
+  <!-- CHAI in the chilli-red box, white Anton (the card's .box) -->
+  <g transform="rotate(-3 540 870)">
+    <rect x="300" y="800" width="480" height="150" rx="10" fill="#ff3b2f"/>
+    <text x="540" y="918" font-family="Anton" font-size="118" letter-spacing="18" text-anchor="middle" fill="#fff">CHAI</text>
   </g>
-
-  <!-- outer ring -->
-  <circle cx="540" cy="540" r="528" fill="none" stroke="#08080a" stroke-width="24"/>
 </svg>
 <script>
-  // sunburst: 24 alternating rays
-  const g = document.getElementById('rays'), n = 24, R = 900;
+  // 24 manga speed rays, very dark so the mascot pops
+  const g = document.getElementById('rays'), n = 32, R = 900;
   for (let i = 0; i < n; i += 2) {
     const a1 = (i / n) * 2 * Math.PI, a2 = ((i + 1) / n) * 2 * Math.PI;
     const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
     p.setAttribute('d', `M0 0 L${R * Math.cos(a1)} ${R * Math.sin(a1)} L${R * Math.cos(a2)} ${R * Math.sin(a2)} Z`);
-    p.setAttribute('fill', '#ffb01f');
+    p.setAttribute('fill', '#17171b');
     g.appendChild(p);
   }
 </script>
