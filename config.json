@@ -83,12 +83,12 @@
   "approvalModeNote": "Manual until the user approves the first samples and says to auto-post. Instagram credentials go in .env (never in chat logs or the repo).",
   "caps": {
     "maxPostsPerDay": 15,
-    "minHoursBetweenPosts": 0.7,
+    "minHoursBetweenPosts": 0.5,
     "quietHoursIst": {
       "start": "23:30",
       "end": "09:00"
     },
-    "schedule": "Hourly, 9:00 to 23:00 IST (15 slots/day), run by the scheduled task anime-chai-hourly-post. Gap is 0.7 h because the scheduler can start a run up to ~15 min late."
+    "schedule": "Hourly, 9:00 to 23:00 IST (15 slots/day), run by the cloud scheduled task trig_01H8NraqswEN2FzcBURnLiac. Gap is 0.5 h because the scheduler can start a run up to ~15 min late, and a manual run can sit between two slots."
   },
   "mix": {
     "cardsPerReel": 3,
@@ -132,5 +132,5 @@
     ],
     "maxSlides": 10
   },
-  "approvalNote": "2026-12-08: the user asked to post every hour from 9 AM to 11 PM, so hourly runs post without a per-post review. A run only posts if the render check is clean, every image was looked at, and the story passes VOICE.md Never rules; otherwise it skips the slot. The user can say \"manual\" in chat to switch back."
+  "approvalNote": "2026-12-09: the user said: \"dont have any minimum score criteria just post the one who has most scores and has to post every hour till 11 pm and starts from 9 am\". Every hourly run posts the top-scoring unposted story; it only moves down the list if the top one breaks the VOICE.md Never list or has no usable image. Say \"manual\" in chat to switch back to review."
 }
