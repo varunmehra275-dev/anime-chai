@@ -55,4 +55,5 @@ Source: <official account / outlet, date>
 - Mocking a country, religion, caste or community. No "Indian fans are cringe" bait.
 - Joking about a death, an illness or a studio fire. Sad news gets the RIP tag, no sticker and no joke.
 - Fandom-war bait ("X is better than Y, fight me") or attacking other pages.
+- A fan theory presented as canon, or without "Theory by u/<author> on r/<sub>".
 - Copying another page's wording, edits or graphics. Read their post for the lead, then write ours from the source.

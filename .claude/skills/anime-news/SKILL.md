@@ -24,6 +24,7 @@ Crunchyroll, Netflix or YouTube and wants the news fast plus a laugh. **Goal:** 
 | `reel/reel.mp4`, `reel/cover.jpg` | Rendered reel (`scripts/reel.mjs`) |
 | `scripts/fresh-news.mjs` | Anime headlines from ANN, Crunchyroll News, MAL, Anime Corner and Otaku USA, newest first, with the number of outlets carrying each story |
 | `scripts/get-art.mjs` | Saves the full-size image of an official X post as `assets/art.jpg` (official handles only, no login) |
+| `scripts/reddit-theories.mjs` | Top fan theories and character stories of the month from the subreddits of the 11 core shows (Apify, cached 20 h in `runs/theories.json`), minus ones already posted |
 | `scripts/get-clip.mjs` | Downloads a video from an official X post (official handles only) |
 | `scripts/publish.mjs` | Posts to Instagram (dry run by default; `--publish` to post) |
 
@@ -47,7 +48,24 @@ Skip reviews, episode recaps, and rumours you can't confirm.
 | **Card carousel** | 2 to 5 related items (a roundup: "Crunchyroll's 2027 list", "VA news") | One `.slide` per item, same layout |
 | **Trailer reel** | An official trailer or PV dropped | `--reel`; 8 to 30 s of the clip, text above and below |
 
-Mix: about 3 cards for each reel (`config.json` mix).
+| **Fan theory carousel** | Theory slots (13:00, 17:00, 21:00 IST) | 3 to 5 slides: hook, the theory in our words, the evidence (chapter/episode refs), chai take verdict |
+
+Mix: about 3 cards for each reel (`config.json` mix), plus the 3 daily theory slots.
+
+### Fan theories and character stories (Reddit)
+
+`node --env-file=.env scripts/reddit-theories.mjs` lists them, best first. Pick the top one that is a real
+theory or character story (backstory, foreshadowing, hidden meaning, "what if"), not a meme, a rant or a fan-art post.
+Open the Reddit post (image posts: read the image) and the chapter or episode it cites.
+
+- **It's a theory, and the card says so.** Tag "FAN THEORY" on every slide; never write it as fact or canon.
+- **Our words, their credit.** Summarise in the VOICE.md voice; never copy their sentences or reuse their images.
+  Slide 1 and the caption credit "Theory by u/<author> on r/<sub>", and the caption links the post.
+- **Art is still official only** (step 4): the show's key visual or official stills, not the Redditor's edit or fan art.
+- **Spoilers:** if the theory leans on manga chapters past the anime, or the post is marked spoiler, slide 1 says
+  "⚠️ MANGA SPOILERS (ch. N)" and the caption opens with "⚠️ spoilers below".
+- End with a question ("Canon by the final arc, or cope?"): comments are what theory posts live on.
+- Put the Reddit post id in `post.json` (`redditId`) so the ledger never repeats it.
 
 ## 3. Research: a post is a lead, never a source
 
