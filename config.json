@@ -82,13 +82,13 @@
   "approvalMode": "auto",
   "approvalModeNote": "Manual until the user approves the first samples and says to auto-post. Instagram credentials go in .env (never in chat logs or the repo).",
   "caps": {
-    "maxPostsPerDay": 15,
+    "maxPostsPerDay": 3,
     "minHoursBetweenPosts": 0.5,
     "quietHoursIst": {
       "start": "23:30",
       "end": "09:00"
     },
-    "schedule": "Hourly, 9:00 to 23:00 IST (15 slots/day), run by the cloud scheduled task trig_01H8NraqswEN2FzcBURnLiac. Gap is 0.5 h because the scheduler can start a run up to ~15 min late, and a manual run can sit between two slots."
+    "schedule": "3 posts a day at 11:00, 17:00 (fan theory) and 19:00 IST via cloud trigger trig_01H8NraqswEN2FzcBURnLiac (cron 30 5,11,13 * * * UTC). User request 2026-12-09."
   },
   "mix": {
     "cardsPerReel": 3,

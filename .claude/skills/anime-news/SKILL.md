@@ -48,9 +48,9 @@ Skip reviews, episode recaps, and rumours you can't confirm.
 | **Card carousel** | 2 to 5 related items (a roundup: "Crunchyroll's 2027 list", "VA news") | One `.slide` per item, same layout |
 | **Trailer reel** | An official trailer or PV dropped | `--reel`; 8 to 30 s of the clip, text above and below |
 
-| **Fan theory carousel** | Theory slots (13:00, 17:00, 21:00 IST) | 3 to 5 slides: hook, the theory in our words, the evidence (chapter/episode refs), chai take verdict |
+| **Fan theory carousel** | The 17:00 IST slot | 3 to 5 slides: hook, the theory in our words, the evidence (chapter/episode refs), chai take verdict |
 
-Mix: about 3 cards for each reel (`config.json` mix), plus the 3 daily theory slots.
+Mix: about 3 cards for each reel (`config.json` mix), on the 11:00 and 19:00 IST news slots; 17:00 IST is the fan theory.
 
 ### Fan theories and character stories (Reddit)
 

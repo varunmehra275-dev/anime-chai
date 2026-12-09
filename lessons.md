@@ -12,3 +12,6 @@ Newer entries win over older ones and over the skill.
 - **What was wrong:** the hourly run skipped slots when no story scored 16+.
 - **New rule:** every hourly slot (9:00 to 23:00 IST) posts the highest-scoring unposted story. Move to the next story only if the top one breaks the VOICE.md Never list or has no usable official/rights-holder image. Widen fresh-news to 24 h, then 48 h, when fewer than 5 unposted stories are left. The VOICE.md Never list still applies.
 - **Step changed:** SKILL.md step 1 (no score threshold); config.json caps.minHoursBetweenPosts 0.5.
+
+## 2026-12-09 · 3 posts a day
+User: "just we should have 3 post per day and the timing should be 11 am 5pm and 7 pm". News at 11:00 and 19:00 IST, fan theory at 17:00 IST. Cap 3/day. Overrides the earlier hourly schedule.
