@@ -1,0 +1,136 @@
+{
+  "account": "@animechai_",
+  "brandName": "Anime Chai",
+  "promise": "Anime news, served hot. With one chai take.",
+  "tracker": {
+    "spreadsheetId": "1cgQTvzR6B5OAOSQvmbCSW5QCkSXZeJPjkwIBGXa4DNg",
+    "url": "https://docs.google.com/spreadsheets/d/1cgQTvzR6B5OAOSQvmbCSW5QCkSXZeJPjkwIBGXa4DNg/edit",
+    "tabs": {
+      "posts": "Posts",
+      "storyQueue": "Story queue",
+      "accountLog": "Account log",
+      "settings": "Settings",
+      "links": "Links",
+      "howItWorks": "How it works"
+    },
+    "postsColumns": [
+      "folder",
+      "status",
+      "story",
+      "franchise",
+      "format",
+      "slides",
+      "indiaAngle",
+      "score_FORMULA_DO_NOT_WRITE",
+      "chaiTake",
+      "sourceUrl",
+      "officialSourceUrl",
+      "artSourceUrl",
+      "captionHook",
+      "igMediaId",
+      "igUrl",
+      "postedAtIst",
+      "followersAtPost",
+      "reach24h",
+      "likes24h",
+      "comments24h",
+      "saves24h",
+      "shares24h",
+      "followers24h",
+      "reach7d",
+      "likes7d",
+      "comments7d",
+      "saves7d",
+      "shares7d",
+      "followers7d",
+      "followsCredited7d_FORMULA_DO_NOT_WRITE",
+      "yourNotes_DO_NOT_WRITE"
+    ],
+    "storyQueueColumns": [
+      "addedIst",
+      "firstReportedIst",
+      "story",
+      "franchise",
+      "sourceUrl",
+      "officialSourceUrl",
+      "outletsCarrying",
+      "indiaAngle",
+      "format",
+      "fresh",
+      "fandom",
+      "art",
+      "official",
+      "memeable",
+      "indiaBonus_FORMULA_DO_NOT_WRITE",
+      "total_FORMULA_DO_NOT_WRITE",
+      "decision",
+      "postFolder",
+      "notes"
+    ],
+    "accessNote": "2026-12-08: after the user shared the sheet, the Sheets connector can read and write it (tested on Settings!B7). Write rows directly. If it ever refuses again, fall back to runs/tracker-pending.md and tell the user."
+  },
+  "nameNote": "2026-12-08: placeholder name picked by Claude; the user said \"You pick for now\". Change brandName/account here AND HANDLE in brand/frame.js when the real handle is decided.",
+  "niche": "Anime news (seasons, trailers, films, cast/VA news, manga milestones, India releases), for Indian anime fans.",
+  "references": [
+    "https://www.instagram.com/p/DbYjiXoiasN/",
+    "https://www.instagram.com/p/DgozUIpBOVo/",
+    "https://www.instagram.com/p/DgrYjYpB0kt/",
+    "https://www.instagram.com/reel/DWdQXQTAB9E/",
+    "https://www.instagram.com/reel/DJPUwn6zbJd/"
+  ],
+  "referencesNote": "All five are @animespotlight / @animespotlightworld. We copy the FORMAT (art on top, condensed caps headline, yellow phrase, red box, short dek; trailer reels with text above and below the clip), never their posts, edits, logo or wording.",
+  "approvalMode": "auto",
+  "approvalModeNote": "Manual until the user approves the first samples and says to auto-post. Instagram credentials go in .env (never in chat logs or the repo).",
+  "caps": {
+    "maxPostsPerDay": 15,
+    "minHoursBetweenPosts": 0.7,
+    "quietHoursIst": {
+      "start": "23:30",
+      "end": "09:00"
+    },
+    "schedule": "Hourly, 9:00 to 23:00 IST (15 slots/day), run by the scheduled task anime-chai-hourly-post. Gap is 0.7 h because the scheduler can start a run up to ~15 min late."
+  },
+  "mix": {
+    "cardsPerReel": 3,
+    "note": "Roughly 3 cards (single image or 2-5 card carousel) to 1 trailer reel."
+  },
+  "trailerClips": {
+    "maxClipSec": 45,
+    "clipMaxAgeHours": 48,
+    "officialHandles": [
+      "Crunchyroll",
+      "NetflixAnime",
+      "AniplexUSA",
+      "aniplex_exmusic",
+      "TOHO_animation",
+      "MAPPA_Info",
+      "ufotable",
+      "kyoanimation",
+      "WIT_STUDIO",
+      "CloverWorks",
+      "toho_anime_en",
+      "anime_freefire",
+      "PrimeVideoIN",
+      "NetflixIndia",
+      "CrunchyrollIN",
+      "Muse_Asia",
+      "AniOneAsia",
+      "SonyYAY",
+      "ShonenJump",
+      "VIZMedia"
+    ],
+    "note": "Add a show's own official account (verified, run by the committee/studio) before using its clip. Never a fan page, news page or reposter."
+  },
+  "canvas": {
+    "card": [
+      1080,
+      1350
+    ],
+    "reel": [
+      1080,
+      1920
+    ],
+    "maxSlides": 10
+  },
+  "approvalNote": "2026-12-08: the user asked to post every hour from 9 AM to 11 PM, so hourly runs post without a per-post review. A run only posts if the render check is clean, every image was looked at, and the story passes VOICE.md Never rules; otherwise it skips the slot. The user can say \"manual\" in chat to switch back."
+}

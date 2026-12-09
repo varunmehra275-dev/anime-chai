@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>[Headline]</title>
+<link rel="stylesheet" href="../../brand/brand.css">
+<style>
+  /* Move the art's focus if a face is cut off: object-position X% Y% */
+  .art img { object-position: 50% 25%; }
+</style>
+</head>
+<body>
+
+<!-- NEWS CARD. One slide = single image post. Add more <section class="slide"> (up to 10) for a carousel
+     (e.g. two stories in one post, like a "VA news" roundup). Keep ONE yellow phrase per headline,
+     at most ONE red box, and exactly ONE chai take per slide. -->
+<section class="slide" data-kind="card">
+  <div class="art"><img src="assets/art.jpg" alt="[what the art shows]"><div class="credit">[© Studio / Publisher]</div></div>
+  <div class="chai-take"><div class="ct-label">Chai take</div><div class="ct-line">[meme line, 8 words max]</div></div>
+  <div class="copy">
+    <div class="tag">Anime News</div>
+    <h1>[Show / person] [did what] <span class="hl">[the phrase that matters]</span><br><span class="box">[punch line]</span></h1>
+    <div class="dek">[One plain-English sentence with the key fact: date, platform, studio.]</div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>

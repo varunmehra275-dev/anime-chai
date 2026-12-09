@@ -1,0 +1,17 @@
+{
+  "name": "anime-chai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "node scripts/new-post.mjs",
+    "render": "node scripts/render.mjs",
+    "reel": "node scripts/reel.mjs",
+    "preview": "node scripts/preview.mjs",
+    "news": "node scripts/fresh-news.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "puppeteer-core": "^23.11.1"
+  }
+}
